@@ -1,0 +1,59 @@
+/* ==========================================================================
+   LensaKita – Visual Photo Gallery
+   Design System & CSS Custom Properties
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --bg-primary: #F8F9FA;
+  --bg-surface: #FFFFFF;
+  --bg-secondary: #E9ECEF;
+  --bg-subtle: #F1F3F5;
+
+  /* Text Hierarchy */
+  --text-primary: #202124;
+  --text-secondary: #5F6368;
+  --text-muted: #80868B;
+  --text-inverse: #FFFFFF;
+
+  /* Brand & Accent */
+  --accent-primary: #4169E1;
+  --accent-hover: #3154C4;
+  --accent-soft: rgba(65, 105, 225, 0.1);
+  --accent-border: rgba(65, 105, 225, 0.28);
+
+  /* Semantic Colors */
+  --danger: #E53935;
+  --danger-soft: rgba(229, 57, 53, 0.12);
+  --success: #1E8E3E;
+
+  /* Borders & Dividers */
+  --border-light: #E2E6EA;
+  --border-medium: #D2D7DD;
+
+  /* Elevation & Shadows */
+  --shadow-xs: 0 1px 2px rgba(32, 33, 36, 0.05);
+  --shadow-sm: 0 4px 12px rgba(32, 33, 36, 0.06);
+  --shadow-md: 0 10px 28px rgba(32, 33, 36, 0.09);
+  --shadow-lg: 0 20px 48px rgba(32, 33, 36, 0.14);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Spacing & Layout */
+  --container-max: 1380px;
+  --navbar-height: 72px;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
